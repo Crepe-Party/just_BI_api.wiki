@@ -1,1 +1,8 @@
 Welcome to the just_be_api wiki!
+  
+# Configurations
+* [IDE config](IDE_install)
+  
+# Diagrams
+* [Class](class_diagrams)
+* [Sequence](squence_diagrams)
