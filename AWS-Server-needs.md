@@ -2,4 +2,4 @@ OS:
 - debian
 
 Specs:
-- raspberry pi is enough 🤗
+- 1GB of RAM max
