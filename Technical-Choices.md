@@ -1,0 +1,8 @@
+## "Hardware"
+- OS: debian 9
+- Specs:
+    - 1GB of RAM is enough
+
+## Software
+- Router: Express
+- Programming Language: NodeJS
