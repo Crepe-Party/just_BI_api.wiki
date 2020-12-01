@@ -6,3 +6,5 @@ Welcome to the just_be_api wiki!
 # Diagrams
 * [Class](class_diagrams)
 * [Sequence](squence_diagrams)
+
+* [Technical Choices](Technical-Choices)
