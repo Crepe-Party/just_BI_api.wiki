@@ -8,3 +8,4 @@
 - Programming Language: NodeJS
 - Test Library: Jest
 - Connector: AWS-Sdk
+- Reverse Proxy: Nginx
