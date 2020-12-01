@@ -7,4 +7,6 @@ Welcome to the just_be_api wiki!
 * [Class](class_diagrams)
 * [Sequence](squence_diagrams)
 
+# Needs
+* [Infrastructure](Infrastructure)
 * [Technical Choices](Technical-Choices)
