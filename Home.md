@@ -5,7 +5,7 @@ Welcome to the just_be_api wiki!
   
 # Diagrams
 * [Class](class_diagrams)
-* [Sequence](squence_diagrams)
+* [Sequence](sequence_diagrams)
 
 # Needs
 * [Infrastructure](Infrastructure)
