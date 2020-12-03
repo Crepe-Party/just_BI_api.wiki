@@ -6,6 +6,6 @@
 ## Software
 - Router: Express
 - Programming Language: NodeJS
-- Test Library: Jest
+- Test Library: Mocha
 - Connector: AWS-Sdk
 - Reverse Proxy: Nginx
