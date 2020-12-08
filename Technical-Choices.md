@@ -8,4 +8,5 @@
 - Programming Language: NodeJS
 - Test Library: Mocha
 - Connector: AWS-Sdk
-- Reverse Proxy: Nginx
+- Reverse Proxy: Nginx (80/443)
+
