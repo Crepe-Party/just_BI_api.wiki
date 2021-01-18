@@ -5,3 +5,6 @@
 ![upload_file_on_bucket_sequence](ressources/diagrams/sequence/UploadFileOnBucket.png)
 ## Delete bucket
 ![delete_bucket_sequence](ressources/diagrams/sequence/DeleteBucket.png)
+## Rekognition bucket
+![delete_bucket_sequence](ressources/diagrams/sequence/Rekognition.png)
+[link](ressources/diagrams/sequence/Rekognition.png)
