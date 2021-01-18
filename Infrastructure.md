@@ -1,5 +1,4 @@
-![Infra](https://i.imgur.com/Llody9r.png)
-
+![Infra](ressources/diagrams/infra/infra_diagram_0.png)
 - 1,2: Send the image to our http API
 - 3: Store the image into S3 Bucket
 - 4: Request image analysis to Rekognition
